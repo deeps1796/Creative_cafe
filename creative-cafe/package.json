@@ -1,0 +1,1 @@
+{"name":"creative-cafe","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test scripts/reservations.test.mjs","dev":"node scripts/preview.mjs","db:generate":"drizzle-kit generate --name reservations"},"devDependencies":{"drizzle-kit":"^0.31.10","drizzle-orm":"^0.45.2","esbuild":"^0.25.12"}}
